@@ -2,6 +2,7 @@
 --CS 2550
 --Dr. Ball
 --Assignment 2
+--Summer 2023
 
 --Problem #1
 SELECT

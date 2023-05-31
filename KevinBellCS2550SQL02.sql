@@ -22,7 +22,7 @@ SELECT
     to_char(sectionid)                               AS sectionid,
     courseid,
     to_char(sectionstartdate, 'MM/DD/YYYY HH:MI AM') AS "Section Start Time",
-    l                                                ocationid
+    locationid
 FROM
     sections
 WHERE
